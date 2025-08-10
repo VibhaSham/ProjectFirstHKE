@@ -1,0 +1,68 @@
+What is OBD-II?
+OBD-II is a diagnostic interface available in almost all cars manufactured after 1996.
+
+It’s used to read real-time vehicle data like:
+
+Speed
+
+RPM
+
+Engine temperature
+
+Error codes (check engine light codes)
+
+2️⃣ Why you’re getting the error
+The Python code using obd is trying to connect to an OBD-II adapter.
+
+If no OBD-II adapter is plugged in or paired, it can’t find a connection and prints:
+
+pgsql
+Copy
+Edit
+[obd.obd] Query failed, no connection available
+3️⃣ Hardware you need
+An OBD-II adapter such as:
+
+ELM327 USB adapter (connects to your laptop via USB)
+
+ELM327 Bluetooth adapter (connects via Bluetooth)
+
+ELM327 WiFi adapter (connects via WiFi)
+
+These adapters plug into your car’s OBD-II port.
+
+4️⃣ Where to find the OBD-II port
+Usually under the steering wheel or near the driver’s side dashboard.
+
+Sometimes covered with a plastic flap.
+
+5️⃣ Steps to make it work
+(A) Plug in & connect
+Turn off your car.
+
+Plug the OBD-II adapter into the car’s OBD-II port.
+
+Turn your car to the ON position (engine can be off, but electronics on).
+
+Connect the adapter to your laptop:
+
+USB: Just plug in.
+
+Bluetooth: Pair in your laptop’s Bluetooth settings.
+
+WiFi: Connect to its hotspot.
+
+(B) Test the connection
+Before running your Python code, try:
+
+bash
+Copy
+Edit
+python -m obd
+If it finds the adapter, you’ll see something like:
+
+css
+Copy
+Edit
+Connecting to OBD-II...
+Connected to /dev/ttyUSB0
